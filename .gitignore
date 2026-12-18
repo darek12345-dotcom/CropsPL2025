@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/CITATION.cff
+!/requirements.txt
+!/docs/
+!/docs/*.md
+!/docs/Fig03_width.png
+!/docs/FigS09_regional.png
+!/src/
+!/src/*.py
+!/src/inputs.json
+!/tests/
+!/tests/*.py
+!/notebooks/
+!/notebooks/reproduce_results.ipynb

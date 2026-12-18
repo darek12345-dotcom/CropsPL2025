@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+title: "Crop classification in Poland, 2025 — aggregate analysis tools"
+message: "Please cite this software and the companion dataset when using the study results."
+version: "34.0.0"
+license: MIT
+authors:
+  - family-names: Gozdowski
+    given-names: Dariusz
+    affiliation: Warsaw University of Life Sciences – SGGW
+references:
+  - type: dataset
+    authors:
+      - family-names: Gozdowski
+        given-names: Dariusz
+    title: "Aggregate data and reproducible code for crop classification by effective parcel width in Poland, 2025"
+    doi: "10.17632/gzjdwmkk94.1"
